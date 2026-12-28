@@ -9,7 +9,6 @@
 ```
 index.html                     หน้ารวมรายงาน (รายงานใหม่ใส่บนสุด)
 reports/YYYY-MM-DD-shortname/  รายงานละโฟลเดอร์ ไฟล์หลักชื่อ index.html
-reports/YYYY-MM-DD-market-weekly/  ตลาดพุกเคมีรายสัปดาห์ (ทุกวันจันทร์)
 robots.txt                     กันไม่ให้เครื่องมือค้นหาเก็บหน้า
 ```
 
